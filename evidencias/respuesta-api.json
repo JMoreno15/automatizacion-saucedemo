@@ -1,0 +1,70 @@
+{
+  "url": "https://randomuser.me/api/?nat=us,gb,es",
+  "estado": 200,
+  "cuerpo": {
+    "results": [
+      {
+        "gender": "male",
+        "name": {
+          "title": "Mr",
+          "first": "Cesar",
+          "last": "Ortiz"
+        },
+        "location": {
+          "street": {
+            "number": 4016,
+            "name": "Avenida de Burgos"
+          },
+          "city": "Gijón",
+          "state": "Castilla y León",
+          "country": "Spain",
+          "postcode": 29396,
+          "coordinates": {
+            "latitude": "79.6081",
+            "longitude": "-1.4429"
+          },
+          "timezone": {
+            "offset": "+9:30",
+            "description": "Adelaide, Darwin"
+          }
+        },
+        "email": "cesar.ortiz@example.com",
+        "login": {
+          "uuid": "3ae61453-41b5-4705-ac43-70aa7e9dc11b",
+          "username": "brownduck548",
+          "password": "sailboat",
+          "salt": "qgSwDat6",
+          "md5": "6b0ebd956e7a5c9a07990840a0e851b1",
+          "sha1": "ff4e2adb3eac131ee1bc0919833558175cebe75d",
+          "sha256": "badd55fd1787102a338a5eb5630a45d621350321434451f15627fc026d8064d1"
+        },
+        "dob": {
+          "date": "1946-05-07T21:01:16.866Z",
+          "age": 80
+        },
+        "registered": {
+          "date": "2015-04-12T06:59:45.700Z",
+          "age": 11
+        },
+        "phone": "949-688-007",
+        "cell": "686-190-711",
+        "id": {
+          "name": "DNI",
+          "value": "63744436-R"
+        },
+        "picture": {
+          "large": "https://randomuser.me/api/portraits/men/62.jpg",
+          "medium": "https://randomuser.me/api/portraits/med/men/62.jpg",
+          "thumbnail": "https://randomuser.me/api/portraits/thumb/men/62.jpg"
+        },
+        "nat": "ES"
+      }
+    ],
+    "info": {
+      "seed": "2b84c406e96313e8",
+      "results": 1,
+      "page": 1,
+      "version": "1.4"
+    }
+  }
+}

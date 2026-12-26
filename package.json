@@ -1,0 +1,18 @@
+{
+  "name": "automatizacion-compra-saucedemo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Automatización E2E del flujo de compra en saucedemo.com con Playwright y TypeScript",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "report": "playwright show-report evidencias/reporte"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12",
+    "pdf-parse": "^2.4.5",
+    "typescript": "^7.1.2"
+  }
+}
